@@ -92,7 +92,8 @@ If you believe code only counts when every byte was typed by hand while sufferin
 ## Do you want a try? 
 Try to here : https://seyyidkadir.github.io/Nes-Ide-Dev/
 
-**itch.io:** https://seyyidkadir.itch.io/nes-dev-ide
+## itch.io:
+https://seyyidkadir.itch.io/nes-dev-ide
 
 
 ## Credits
