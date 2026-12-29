@@ -92,6 +92,9 @@ If you believe code only counts when every byte was typed by hand while sufferin
 ## Do you want a try? 
 Try to here : https://seyyidkadir.github.io/Nes-Ide-Dev/
 
+**itch.io:** https://seyyidkadir.itch.io/nes-dev-ide
+
+
 ## Credits
 
 - Emulator core: [jsnes](https://github.com/bfirsh/jsnes) by Ben Firshman and contributors, Apache License 2.0 ([`LICENSE-jsnes.txt`](LICENSE-jsnes.txt)).
